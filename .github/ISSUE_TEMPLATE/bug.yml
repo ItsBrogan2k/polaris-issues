@@ -1,0 +1,64 @@
+name: Bug report
+description: Something's broken or not working as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps to see the bug for ourselves.
+      placeholder: |
+        1. Open the world map
+        2. Right click a waypoint
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: polaris
+    attributes:
+      label: Polaris version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options: [Fabric, Quilt, Forge, NeoForge, Paper plugin]
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options: [Singleplayer, On a server with Polaris, On a server without Polaris, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Any other mods or plugins you're using, especially other map, performance or shader mods.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Upload `logs/latest.log` or the crash report to https://mclo.gs and paste the link here.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
